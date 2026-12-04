@@ -6,7 +6,7 @@ Exact combinatorial analysis of melodic reconstruction from interval fragments a
 
 [Manuscript](study/MANUSCRIPT.md) · [Reproduction](study/README.md) · [Results](study/results/) · [Español](README.md)
 
-**Status:** exploratory research closed; standalone replication and academic review pending.
+**Status:** active development closed (4 December 2026). This repository remains public to preserve the manuscript, exact counting method, numerical results and negative control. The corpus results do not establish a general musical regularity. Full standalone replication and academic review remain pending.
 
 The study counts compatible pitch-class interval words from complete multisets of consecutive fragments with known boundaries. The analysis covers 382 Bach chorales, 51 traditional tunes and 740 Essen folk melodies.
 

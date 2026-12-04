@@ -10,7 +10,7 @@ Análisis combinatorio exacto de la reconstrucción melódica a partir de fragme
 
 Se estudia la ambigüedad de reconstrucción a partir del multiconjunto completo de fragmentos consecutivos de intervalos de clase de altura, con fronteras conocidas. El recuento exacto emplea equivalencia k-abeliana, grafos de De Bruijn y recorridos eulerianos.
 
-**Estado:** investigación exploratoria cerrada; manuscrito pendiente de reproducción independiente y revisión académica.
+**Estado:** desarrollo activo cerrado (4 de diciembre de 2026). El repositorio permanece público para conservar el manuscrito, el método de recuento exacto, los resultados numéricos y el contraste negativo. Los resultados de los corpus no establecen una regularidad musical general. La reproducción independiente integral y la revisión académica siguen pendientes.
 
 ## Resultados
 
